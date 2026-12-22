@@ -1,14 +1,11 @@
 # AI-for-cybersecurity
 Artificial Intelligence · Cybersecurity
 # URL Phishing Detection – Machine Learning for Cybersecurity
-
-**Course:** Artificial Intelligence for Cybersecurity  
+ 
 **Project Type:** Machine Learning · Cybersecurity · Classification  
 **Development Environment:** Google Colab · Python
 
 ## Overview
-
-This project was developed as part of the *Artificial Intelligence for Cybersecurity* university course.
 
 The objective was to investigate the problem of identifying fraudulent URLs associated with phishing websites and develop a machine learning application capable of distinguishing between legitimate and malicious URLs.
 
